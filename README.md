@@ -4,7 +4,7 @@ Infer deterministic JSON Schema (Draft 2020-12) from JSON records or CSV rows. M
 
 ## Problem
 
-Teams receiving JSON exports or CSV files often lack schemas to validate deliveries. Manually authoring them is error-prone, and existing inference tools often use the first record as the sole source of truth or cast identifiers like \"007\" into integers incorrectly. This utility merges all records into a single, deterministic schema.
+Teams receiving JSON exports or CSV files often lack schemas to validate deliveries. Manually authoring them is error-prone, and existing inference tools often use the first record as the sole source of truth or cast identifiers like "007" into integers incorrectly. This utility merges all records into a single, deterministic schema.
 
 ## Installation
 
@@ -33,7 +33,7 @@ print(schema["required"])  # ['id']
 
 ## Why not genson
 
-Genson does not support explicit CSV typing that preserves identifiers as strings (e.g., \"007\"), lacks precise format detection for RFC 3339, and produces output that varies with key insertion order.
+Genson does not support explicit CSV typing that preserves identifiers as strings (e.g., "007"), lacks precise format detection for RFC 3339, and produces output that varies with key insertion order.
 
 ## Security
 
