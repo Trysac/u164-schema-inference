@@ -9,7 +9,7 @@ Teams receiving JSON exports or CSV files often lack schemas to validate deliver
 ## Installation
 
 ```bash
-pip install schema-inference
+pip install "git+https://github.com/Trysac/u164-schema-inference"
 ```
 
 ## Usage
